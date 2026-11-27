@@ -1,66 +1,106 @@
+<!-- Banner Sóng Động Header -->
 <div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0EA5E9,100:06B6D4&height=210&section=header&text=Nguyen%20Quoc%20Nhat&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Full-Stack%20%26%20Backend%20Software%20Engineer&descAlignY=58&descSize=18" />
+</div>
 
-# Xin chào, mình là Nguyễn Quốc Nhật 👋
+<!-- Hiệu ứng gõ chữ động -->
+<div align="center">
+  <a href="https://github.com/NguyenQuocNhat294">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1000&color=38BDF8&center=true&vCenter=true&width=680&lines=Building+Scalable+Web+Apps+with+Node.js+%26+React;Designing+High-Performance+MongoDB+Architectures;Turning+Real-World+Problems+into+Clean+Software" alt="Typing SVG" />
+  </a>
+</div>
 
-**Software Engineer | Full-Stack & Backend Developer**
+<!-- Badges Liên hệ & Lượt xem -->
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=NguyenQuocNhat294&label=PROFILE%20VIEWS&color=4F46E5&style=for-the-badge" alt="Profile Views" />
+  <a href="mailto:email-cua-ban@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://github.com/NguyenQuocNhat294?tab=repositories">
+    <img src="https://img.shields.io/badge/Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repos" />
+  </a>
+</div>
 
-*Xây dựng các hệ thống web thực tế, tối ưu hóa cơ sở dữ liệu và tự động hóa quy trình.*
+<br/>
 
-[![GitHub followers](https://img.shields.io/github/followers/NguyenQuocNhat294?label=Follow&style=social)](https://github.com/NguyenQuocNhat294)
+<!-- Khu vực Giới thiệu dạng Terminal / Code Card -->
+<table>
+  <tr>
+    <td width="58%" valign="top">
+      <h3>⚡ <code>whoami</code> — Thông tin nhanh</h3>
+      <ul>
+        <li>🔭 <b>Định hướng:</b> Phát triển ứng dụng Web Full-Stack & kiến trúc Backend (<b>Node.js, Express, MongoDB</b>).</li>
+        <li>🚀 <b>Dự án trọng tâm:</b> Xây dựng hệ thống truy xuất nguồn gốc chuỗi cung ứng <b>FruitTrace</b> và các nền tảng đặt vé trực tuyến.</li>
+        <li>🧠 <b>Kỹ năng lõi:</b> Thiết kế lược đồ cơ sở dữ liệu, xây dựng RESTful API, xử lý dữ liệu lớn (MapReduce) và tự động hóa quy trình bằng <b>Python</b>.</li>
+        <li>🤝 <b>Trạng thái:</b> Sẵn sàng cho các vị trí <i>Software Engineer / Backend / Full-Stack Developer</i>.</li>
+      </ul>
+    </td>
+    <td width="42%" valign="top">
+      <h3>🧬 <code>developer.json</code></h3>
+      <pre lang="json">
+{
+  "name": "Nguyễn Quốc Nhật",
+  "role": "Full-Stack Developer",
+  "stack": [
+    "Node.js",
+    "Express",
+    "MongoDB",
+    "React",
+    "Python"
+  ],
+  "architecture": "REST API & MVC",
+  "status": "Open to Work 🟢"
+}
+      </pre>
+    </td>
+  </tr>
+</table>
 
+---
+
+### 🛠️ Tech Stack & Công cụ
+
+<div align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=js,ts,python,nodejs,express,mongodb,react,vite,html,css,git,github,postman,vscode&perline=7" />
+  </a>
 </div>
 
 ---
 
-### 👨‍💻 Giới thiệu bản thân
-
-- 🔭 Hiện đang tập trung phát triển các ứng dụng web Full-Stack với **Node.js, Express** và **MongoDB**.
-- 🌱 Quan tâm đến thiết kế kiến trúc hệ thống, xử lý dữ liệu lớn (Big Data / MapReduce) và tự động hóa bằng **Python**.
-- 💡 Yêu thích việc biến các bài toán thực tế thành sản phẩm hoàn chỉnh từ khâu thiết kế database đến triển khai giao diện.
-- 📫 Liên hệ công việc: **nqn02092004@gmail.com**
-
----
-
-### 🛠️ Công nghệ & Công cụ
-
-**Ngôn ngữ lập trình**
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-**Backend & Cơ sở dữ liệu**
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-
-**Frontend & Công cụ phát triển**
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-
----
-
-### 🚀 Dự án tiêu biểu
-
-| Dự án | Mô tả | Công nghệ |
-| :--- | :--- | :--- |
-| **FruitTrace** | Hệ thống truy xuất nguồn gốc nông sản theo chuỗi cung ứng (quản lý trang trại, lô hàng, sản phẩm và nhật ký truy xuất). | `MongoDB` `Node.js` `Express` `React` |
-| **Messenger Chat Bot** | Bot tự động hóa tương tác và lập lịch thông báo cho nhóm chat trên nền tảng Messenger. | `Node.js` `JavaScript` |
-| **Big Data Log Analysis** | Phân tích và tổng hợp dữ liệu lớn bằng mô hình MapReduce kết hợp script xử lý văn bản. | `MongoDB` `Python` |
-
-link debloy : https://fruit-trace-fe.vercel.app/https://fruit-trace-fe.vercel.app/ 
-
-
-
-
----
-
-### 📊 Thống kê GitHub
+### 🚀 Dự án nổi bật
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=NguyenQuocNhat294&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NguyenQuocNhat294&layout=compact&langs_count=6&theme=tokyonight" />
+  <a href="https://github.com/NguyenQuocNhat294/FruitTrace">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=NguyenQuocNhat294&repo=FruitTrace&theme=tokyonight&hide_border=true" />
+  </a>
+  <a href="https://github.com/NguyenQuocNhat294/webmuavexemphim">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=NguyenQuocNhat294&repo=webmuavexemphim&theme=tokyonight&hide_border=true" />
+  </a>
+</div>
+
+<br/>
+
+| Hệ thống | Kiến trúc & Vai trò | Mã nguồn |
+| :--- | :--- | :--- |
+| **FruitTrace (Full System)** | Hệ thống truy xuất nguồn gốc nông sản theo chuỗi cung ứng (trang trại, lô hàng, sản phẩm, nhật ký truy xuất). | [Core](https://github.com/NguyenQuocNhat294/FruitTrace) • [Backend](https://github.com/NguyenQuocNhat294/FruitTraceBE) • [Frontend](https://github.com/NguyenQuocNhat294/FtruiTraceFE) |
+link debloy web : https://fruit-trace-fe.vercel.app
+| **Web Đặt Vé Xem Phim** | Nền tảng đặt vé trực tuyến, quản lý suất chiếu, chọn ghế và xử lý luồng đặt vé người dùng. | [Repository](https://github.com/NguyenQuocNhat294/webmuavexemphim) |
+
+---
+
+### 📊 Thống kê & Hoạt động GitHub
+
+<div align="center">
+  <img height="170em" src="https://github-readme-stats.vercel.app/api?username=NguyenQuocNhat294&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" />
+  <img height="170em" src="https://streak-stats.demolab.com?user=NguyenQuocNhat294&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=NguyenQuocNhat294&theme=tokyo-night&hide_border=true&area=true" />
+</div>
+
+<!-- Banner Sóng Động Footer -->
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:0EA5E9,100:4F46E5&height=110&section=footer" />
 </div>
